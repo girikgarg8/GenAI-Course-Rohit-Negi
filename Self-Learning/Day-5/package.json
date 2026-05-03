@@ -1,0 +1,12 @@
+{
+  "name": "day-5",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@google/genai": "^1.50.1",
+    "dotenv": "^17.4.2",
+    "protobufjs": "7.5.5",
+    "readline-sync": "^1.4.10"
+  }
+}

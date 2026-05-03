@@ -1,0 +1,22 @@
+{
+  "name": "day-8",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@google/genai": "^1.50.1",
+    "@langchain/community": "1.1.27",
+    "@langchain/core": "1.1.43",
+    "@langchain/google-genai": "2.1.30",
+    "@langchain/pinecone": "1.0.2",
+    "@langchain/textsplitters": "1.0.1",
+    "@pinecone-database/pinecone": "^5.1.1",
+    "dotenv": "^16.4.5",
+    "pdf-parse": "^1.1.1",
+    "protobufjs": "7.5.5",
+    "readline-sync": "^1.4.10"
+  },
+  "overrides": {
+    "pdf-parse": "^1.1.1"
+  }
+}
